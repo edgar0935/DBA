@@ -79,6 +79,6 @@ CREATE INDEX idx_ventas_cliente ON ventas(cliente_id);
 
 -------------------------------------------------------
 -- esto es para crear la nueva base de datos de respaldo
-CREATE DATABASE gamezone_restaurada;
+--CREATE DATABASE gamezone_restaurada;
 --********usar cuando sea necesario******
 -------------------------------------------------------

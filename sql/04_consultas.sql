@@ -67,6 +67,3 @@ INSERT INTO categorias (nombre, descripcion) VALUES ('Carreras Sim', 'Simuladore
 INSERT INTO categorias (nombre, descripcion) VALUES ('Carreras Sim', 'Simuladores automovilísticos');
 UPDATE categorias SET descripcion = 'Simulación de carreras alta precisión' WHERE nombre = 'Carreras Sim';
 DELETE FROM clientes WHERE cliente_id = 1; --MARCARÁ ERROR POR LO QUE NO TIENE PERMISO DE BORRADO
-
-
-
