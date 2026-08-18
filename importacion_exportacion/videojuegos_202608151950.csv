@@ -1,0 +1,11 @@
+"videojuego_id","titulo","categoria_id","precio","stock","clasificacion"
+1,Black Myth: Wukong,1,1299.00,15,M
+2,Helldivers 2,1,899.00,20,M
+3,Final Fantasy VII Rebirth,2,1499.00,12,T
+4,Dragon's Dogma 2,2,1399.00,10,M
+5,EA Sports FC 25,3,1399.00,25,E
+6,Mario Kart 8 Deluxe,3,1199.00,18,E
+7,Frostpunk 2,4,799.00,8,M
+8,Manor Lords,4,599.00,14,T
+9,Hades II,5,450.00,30,T
+10,Balatro,5,299.00,40,E10+
